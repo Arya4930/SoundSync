@@ -1,0 +1,16 @@
+[package]
+name = "BlueToothSync"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.17.3"
+ringbuf = "0.4.8"
+rubato = "1.0.1"
+anyhow="1"
+windows = { version = "0.56", features = [
+    "Win32_Media_Audio",
+    "Win32_System_Com",
+    "Win32_UI_Shell_PropertiesSystem",
+    "Win32_Devices_FunctionDiscovery"
+]}
